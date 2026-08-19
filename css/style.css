@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+nav {
+  border-bottom: 0.15rem solid #4f4f4f;
+  padding: 1.6rem;
+}
+
+p {
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 4.8rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+.artists {
+  padding: 0.1rem 0;
+  width: 100%;
+  padding: 1.6rem;
+}
+
+.artists .categories {
+  border-bottom: 0.15rem solid #4f4f4f;
+  height: 4.8rem;
+}
+
+section {
+  border-bottom: 0.15rem solid #4f4f4f;
+}
+
+section.page-about {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.about {
+  border-right: 0.2rem solid #4f4f4f;
+  width: 100%;
+}
+
+.categories {
+  display: flex;
+  justify-content: space-between;
+}
+a,
+.genre {
+  font-size: 1.4rem;
+  color: #e37858;
+  font-weight: 700;
+}
+
+.page-info,
+.song-runtime {
+  color: #817f7e;
+}
+
+.small-image img {
+  width: 100%;
+  max-width: 10rem;
+  height: auto;
+  border-radius: 12.5rem;
+}
+
+.artist-images {
+  display: flex;
+  gap: 3rem;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  max-width: 25rem;
+}
+
+span {
+  font-weight: 700;
+}
+
+.description {
+  display: flex;
+  justify-content: space-between;
+}
+
+.image-container {
+  padding: 1rem;
+  border: 0.15rem solid #d2d1d1;
+}
+
+fieldset {
+  border: none;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  font-size: 1.8rem;
+}
+
+input {
+  width: 30rem;
+  font-size: 1.6rem;
+}
+
+.form-field {
+  margin-bottom: 0.5rem;
+}
+select {
+  width: 30rem;
+  padding: 0.4rem;
+  font-size: 1.6rem;
+}
+
+button {
+  background-color: #eb3d08;
+  color: #f9faf9;
+  font-family: "Lato", sans-serif;
+  font-size: 1.8rem;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  width: 15rem;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  padding-bottom: 1.6rem;
+}
